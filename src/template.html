@@ -9,12 +9,18 @@
     <dialog class="project-dialog">
       <form id="project-form">
         <label for="project-title">Title</label>
-        <input name="title" id="project-title" minlength="3" maxlength="50" />
+        <input
+          name="title"
+          id="project-title"
+          minlength="3"
+          maxlength="50"
+          required
+        />
+
+        <button type="button" class="cancel-btn">Cancel</button>
+
+        <button type="submit">Confirm</button>
       </form>
-
-      <button type="button">Cancel</button>
-
-      <button type="submit">Confirm</button>
     </dialog>
 
     <dialog class="todo-dialog">
@@ -42,13 +48,13 @@
         <input name="duedate" id="todo-duedate" type="date" required />
 
         <label for="todo-priority">Priority</label>
-        <select name="priority" id="todo-priority">
+        <select name="priority" id="todo-priority" required>
           <option value="optional">Optional</option>
           <option value="important">Important</option>
           <option value="critical">Critical</option>
         </select>
 
-        <button type="button">Cancel</button>
+        <button type="button" class="cancel-btn">Cancel</button>
 
         <button type="submit">Confirm</button>
       </form>
