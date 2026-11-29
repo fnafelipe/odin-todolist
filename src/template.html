@@ -6,28 +6,54 @@
     <title>Todo List</title>
   </head>
   <body>
+
+    <dialog class="project-dialog">
+      <form id="project-form">
+        <label for="project-title"></label>
+        <input name="title" id="project-title" minlength="3" maxlength="50"/>
+
+      </form>
+    </dialog>
+
+    <dialog class="todo-dialog">
+      <form id="todo-form">
+
+        <label for="todo-title"></label>
+        <input name="title" id="todo-title" type="text" minlength="3" maxlength="50" required/>
+
+        <label for="todo-description"
+        <textarea name="description" id="todo-description" rows="5" maxlength="100" required></textarea>
+
+        <label for="todo-duedate"></label>
+        <input name="duedate" id="todo-duedate" type="date" required />
+
+        <label for="todo-priority"></label>
+        <select name="priority" id="todo-priority">
+          <option value="optional"></option>
+          <option value="important"></option>
+          <option value="critical"></option>
+        </select>
+
+      </form>
+    </dialog>
     <div class="container">
       <div class="pagebar">T A S K D O</div>
 
       <div class="projects-section">
         <h1>Projects</h1>
-        <nav class="projects">
-        </nav>
+        <nav class="projects"></nav>
         <button class="add-project">Add Project +</button>
       </div>
 
       <div class="todos-section">
         <h1>Pending</h1>
-        <nav class="pending-todos">
-        </nav>
+        <nav class="pending-todos"></nav>
         <button class="add-todo">Add Todo +</button>
         <h1>Done</h1>
-        <nav class="done-todos">
-        </nav>
+        <nav class="done-todos"></nav>
       </div>
 
-      <div id="view">
-      </div>
+      <div id="view"></div>
     </div>
   </body>
 </html>

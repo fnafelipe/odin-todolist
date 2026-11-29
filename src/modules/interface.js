@@ -29,7 +29,7 @@ export class Interface {
         } else if (event.target.closest("[data-id]")) {
           if (event.target.classList.contains("remove-project")) {
             this.#removeProjectView(
-              event.target.closest("[data-id").dataset.id,
+              event.target.closest("[data-id]").dataset.id,
             );
           } else {
             this.#changeProjectView(
