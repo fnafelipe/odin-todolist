@@ -6,34 +6,51 @@
     <title>Todo List</title>
   </head>
   <body>
-
     <dialog class="project-dialog">
       <form id="project-form">
-        <label for="project-title"></label>
-        <input name="title" id="project-title" minlength="3" maxlength="50"/>
-
+        <label for="project-title">Title</label>
+        <input name="title" id="project-title" minlength="3" maxlength="50" />
       </form>
+
+      <button type="button">Cancel</button>
+
+      <button type="submit">Confirm</button>
     </dialog>
 
     <dialog class="todo-dialog">
       <form id="todo-form">
+        <label for="todo-title">Title</label>
+        <input
+          name="title"
+          id="todo-title"
+          type="text"
+          minlength="3"
+          maxlength="50"
+          required
+        />
 
-        <label for="todo-title"></label>
-        <input name="title" id="todo-title" type="text" minlength="3" maxlength="50" required/>
+        <label for="todo-description">Description</label>
+        <textarea
+          name="description"
+          id="todo-description"
+          rows="5"
+          maxlength="100"
+          required
+        ></textarea>
 
-        <label for="todo-description"
-        <textarea name="description" id="todo-description" rows="5" maxlength="100" required></textarea>
-
-        <label for="todo-duedate"></label>
+        <label for="todo-duedate">Due Date</label>
         <input name="duedate" id="todo-duedate" type="date" required />
 
-        <label for="todo-priority"></label>
+        <label for="todo-priority">Priority</label>
         <select name="priority" id="todo-priority">
-          <option value="optional"></option>
-          <option value="important"></option>
-          <option value="critical"></option>
+          <option value="optional">Optional</option>
+          <option value="important">Important</option>
+          <option value="critical">Critical</option>
         </select>
 
+        <button type="button">Cancel</button>
+
+        <button type="submit">Confirm</button>
       </form>
     </dialog>
     <div class="container">
