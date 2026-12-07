@@ -53,6 +53,7 @@ export class Interface {
       .querySelector(".todos-section")
       .addEventListener("click", (event) => {
         if (event.target.classList.contains("add-todo")) {
+          this.#addTodoView();
         } else if (event.target.closest("[data-id]")) {
           if (event.target.classList.contains("do-todo")) {
             this.#doTodoView(event.target.closest("[data-id]").dataset.id);
@@ -92,6 +93,17 @@ export class Interface {
 
   #addTodoView() {
     this.#addTodoDialog.showModal();
+
+    this.#setCancelTodoListeners();
+  }
+
+  #setCancelTodoListeners() {
+    const cancelTodoBtn = document.querySelector(".cancel-todo-btn");
+
+    cancelTodoBtn.addEventListener("click", () => {
+      this.#addTodoForm.reset();
+      this.#addTodoDialog.close();
+    });
   }
 
   #doTodoView(todoIdToDo) {
