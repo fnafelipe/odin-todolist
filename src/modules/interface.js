@@ -68,6 +68,10 @@ export class Interface {
     this.#setCancelProjectListeners();
 
     this.#setConfirmProjectListeners();
+
+    this.#setCancelTodoListeners();
+
+    this.#setConfirmTodoListeners();
   }
 
   #addProjectView() {
@@ -111,8 +115,34 @@ export class Interface {
 
   #addTodoView() {
     this.#addTodoDialog.showModal();
+  }
 
-    this.#setCancelTodoListeners();
+  #setConfirmTodoListeners() {
+    this.#addTodoForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const todoData = new FormData(event.target);
+
+      const todoTitle = todoData.get("title");
+
+      const todoDescription = todoData.get("description");
+
+      const todoDueDate = todoData.get("duedate");
+
+      const todoPriority = todoData.get("priority");
+
+      this.#controller.addTodoToProject(
+        todoTitle,
+        todoDescription,
+        todoDueDate,
+        todoPriority,
+      );
+      this.#render();
+
+      this.#addTodoForm.reset();
+
+      this.#addTodoDialog.close();
+    });
   }
 
   #setCancelTodoListeners() {
