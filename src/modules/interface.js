@@ -64,12 +64,30 @@ export class Interface {
           }
         }
       });
+
+    this.#setCancelProjectListeners();
+
+    this.#setConfirmProjectListeners();
   }
 
   #addProjectView() {
     this.#addProjectDialog.showModal();
+  }
 
-    this.#setCancelProjectListeners();
+  #setConfirmProjectListeners() {
+    this.#addProjectForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const projectData = new FormData(event.target);
+
+      const projectTitle = projectData.get("title");
+
+      this.#controller.addProject(projectTitle);
+      this.#render();
+
+      this.#addProjectForm.reset();
+
+      this.#addProjectDialog.close();
+    });
   }
 
   #setCancelProjectListeners() {
