@@ -6,6 +6,10 @@ export class Interface {
   #projects;
   #pendingTodos;
   #doneTodos;
+  #addProjectDialog;
+  #addProjectForm;
+  #addTodoDialog;
+  #addTodoForm;
 
   constructor(controller) {
     this.#controller = controller;
@@ -15,7 +19,13 @@ export class Interface {
     this.#pendingTodos = document.querySelector(".pending-todos");
     this.#doneTodos = document.querySelector(".done-todos");
     this.#projects = document.querySelector(".projects");
-    console.table(this);
+
+    this.#addProjectDialog = document.querySelector(".project-dialog");
+    this.#addTodoDialog = document.querySelector(".todo-dialog");
+
+    this.#addProjectForm = document.getElementById("project-form");
+    this.#addTodoForm = document.getElementById("todo-form");
+
     this.#render();
     this.#bindEvents();
   }
@@ -25,7 +35,7 @@ export class Interface {
       .querySelector(".projects-section")
       .addEventListener("click", (event) => {
         if (event.target.classList.contains("add-project")) {
-          console.log("add");
+          this.#addProjectView();
         } else if (event.target.closest("[data-id]")) {
           if (event.target.classList.contains("remove-project")) {
             this.#removeProjectView(
@@ -33,7 +43,7 @@ export class Interface {
             );
           } else {
             this.#changeProjectView(
-              event.target.closest("[data-id").dataset.id,
+              event.target.closest("[data-id]").dataset.id,
             );
           }
         }
@@ -43,7 +53,6 @@ export class Interface {
       .querySelector(".todos-section")
       .addEventListener("click", (event) => {
         if (event.target.classList.contains("add-todo")) {
-          console.log("add");
         } else if (event.target.closest("[data-id]")) {
           if (event.target.classList.contains("do-todo")) {
             this.#doTodoView(event.target.closest("[data-id]").dataset.id);
@@ -56,6 +65,21 @@ export class Interface {
       });
   }
 
+  #addProjectView() {
+    this.#addProjectDialog.showModal();
+
+    this.#setCancelProjectListeners();
+  }
+
+  #setCancelProjectListeners() {
+    const cancelProjectBtn = document.querySelector(".cancel-project-btn");
+
+    cancelProjectBtn.addEventListener("click", () => {
+      this.#addProjectForm.reset();
+      this.#addProjectDialog.close();
+    });
+  }
+
   #removeProjectView(projectIdToRemove) {
     this.#controller.removeProject(projectIdToRemove);
     this.#render();
@@ -64,6 +88,10 @@ export class Interface {
   #changeProjectView(projectIdToChange) {
     this.#controller.changeCurrentProject(projectIdToChange);
     this.#render();
+  }
+
+  #addTodoView() {
+    this.#addTodoDialog.showModal();
   }
 
   #doTodoView(todoIdToDo) {

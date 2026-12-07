@@ -5,6 +5,16 @@
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
+dialog {
+  margin: auto;
+  background-color: white;
+  width: 250px;
+}
+
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
 html,
 body {
   width: 100%;
