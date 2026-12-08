@@ -68,4 +68,12 @@ export class Project {
     }
     return false;
   }
+
+  toJSON() {
+    return {
+      id: this.#id,
+      title: this.#title,
+      todos: this.#todos,
+    };
+  }
 }
