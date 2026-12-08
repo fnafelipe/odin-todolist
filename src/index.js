@@ -6,24 +6,6 @@ import "./styles.css";
 
 const controller = new Controller();
 
-controller.addProject("work");
-
-controller.addTodoToProject(
-  "clean room",
-  "asdjalksjdklasjdklajdkl jakllkasjdlasjdklasj d adsklsjadklajaslidjalkj dsada",
-  "02/12/2027",
-  "important",
-);
-
-controller.addTodoToProject(
-  "buy bread",
-  "asdjalksjdklasjdklajdkl jakllkasjdlasjdklasj d",
-  "03/20/2027",
-  "critical",
-);
-
-controller.doTodoFromProject(controller.currentProject.todos[1].id);
-
 const taskdo = new Interface(controller);
 
 /*

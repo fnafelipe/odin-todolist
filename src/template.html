@@ -8,55 +8,69 @@
   <body>
     <dialog class="project-dialog">
       <form id="project-form">
-        <label for="project-title">Title</label>
-        <input
-          name="title"
-          id="project-title"
-          minlength="3"
-          maxlength="50"
-          required
-        />
+        <div class="input">
+          <label for="project-title">Title</label>
+          <input
+            name="title"
+            id="project-title"
+            minlength="3"
+            maxlength="50"
+            required
+          />
+        </div>
 
-        <button type="button" class="cancel-project-btn">Cancel</button>
+        <div class="project-btns">
+          <button type="button" class="cancel-project-btn">Cancel</button>
 
-        <button type="submit" class="confirm-project-btn">Confirm</button>
+          <button type="submit" class="confirm-project-btn">Confirm</button>
+        </div>
       </form>
     </dialog>
 
     <dialog class="todo-dialog">
       <form id="todo-form">
-        <label for="todo-title">Title</label>
-        <input
-          name="title"
-          id="todo-title"
-          type="text"
-          minlength="3"
-          maxlength="50"
-          required
-        />
+        <div class="input">
+          <label for="todo-title">Title</label>
+          <input
+            name="title"
+            id="todo-title"
+            type="text"
+            minlength="3"
+            maxlength="50"
+            required
+          />
+        </div>
 
-        <label for="todo-description">Description</label>
-        <textarea
-          name="description"
-          id="todo-description"
-          rows="5"
-          maxlength="100"
-          required
-        ></textarea>
+        <div class="input">
+          <label for="todo-description">Description</label>
+          <textarea
+            name="description"
+            id="todo-description"
+            rows="5"
+            maxlength="100"
+            required
+          ></textarea>
+        </div>
 
-        <label for="todo-duedate">Due Date</label>
-        <input name="duedate" id="todo-duedate" type="date" required />
+        <div class="input">
+          <label for="todo-duedate">Due Date</label>
+          <input name="duedate" id="todo-duedate" type="date" required />
+        </div>
 
-        <label for="todo-priority">Priority</label>
-        <select name="priority" id="todo-priority" required>
-          <option value="optional">Optional</option>
-          <option value="important">Important</option>
-          <option value="critical">Critical</option>
-        </select>
+        <div class="input">
+          <label for="todo-priority">Priority</label>
+          <select name="priority" id="todo-priority" required>
+            <option value="optional">Optional</option>
+            <option value="important">Important</option>
+            <option value="critical">Critical</option>
+          </select>
+        </div>
 
-        <button type="button" class="cancel-todo-btn">Cancel</button>
+        <div class="btns">
+          <button type="button" class="cancel-todo-btn">Cancel</button>
 
-        <button type="submit" class="confirm-todo-btn">Confirm</button>
+          <button type="submit" class="confirm-todo-btn">Confirm</button>
+        </div>
       </form>
     </dialog>
     <div class="container">
