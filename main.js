@@ -1,0 +1,247 @@
+/*
+ * ATTENTION: The "eval" devtool has been used (maybe by default in mode: "development").
+ * This devtool is neither made for production nor for readable output files.
+ * It uses "eval()" calls to create a separate source file in the browser devtools.
+ * If you are trying to read the output file, select a different devtool (https://webpack.js.org/configuration/devtool/)
+ * or disable the default devtool with "devtool: false".
+ * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
+ */
+/******/ (() => { // webpackBootstrap
+/******/ 	"use strict";
+/******/ 	var __webpack_modules__ = ({
+
+/***/ "./node_modules/css-loader/dist/cjs.js!./src/styles.css"
+/*!**************************************************************!*\
+  !*** ./node_modules/css-loader/dist/cjs.js!./src/styles.css ***!
+  \**************************************************************/
+(module, __webpack_exports__, __webpack_require__) {
+
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (__WEBPACK_DEFAULT_EXPORT__)\n/* harmony export */ });\n/* harmony import */ var _node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/css-loader/dist/runtime/noSourceMaps.js */ \"./node_modules/css-loader/dist/runtime/noSourceMaps.js\");\n/* harmony import */ var _node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);\n/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/css-loader/dist/runtime/api.js */ \"./node_modules/css-loader/dist/runtime/api.js\");\n/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);\n// Imports\n\n\nvar ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));\n// Module\n___CSS_LOADER_EXPORT___.push([module.id, `* {\n  padding: 0;\n  margin: 0;\n  box-sizing: border-box;\n  font-family: Verdana, Geneva, Tahoma, sans-serif;\n}\n\ndialog {\n  margin: auto;\n  background-color: white;\n  width: 250px;\n}\n\ndialog::backdrop {\n  background-color: rgba(0, 0, 0, 0.7);\n}\n\nhtml,\nbody {\n  width: 100%;\n  height: 100%;\n}\n\n.project-dialog {\n  width: 450px;\n  height: 200px;\n  border: none;\n  border-radius: 12px;\n}\n\n.todo-dialog {\n  width: 450px;\n  height: 600px;\n  border: none;\n  border-radius: 12px;\n}\n\n#project-form,\n#todo-form {\n  display: flex;\n  padding: 25px;\n  flex-direction: column;\n  justify-content: space-between;\n  align-items: center;\n  width: 100%;\n  height: 100%;\n  font-size: 30px;\n}\n\n.input {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n}\n\n.cancel-project-btn,\n.confirm-project-btn,\n.cancel-todo-btn,\n.confirm-todo-btn {\n  width: 100px;\n  height: 50px;\n  border: none;\n  font-size: 25px;\n  color: white;\n  font-weight: bold;\n  border-radius: 12px;\n}\n\n.cancel-project-btn,\n.cancel-todo-btn {\n  background-color: red;\n}\n\n.confirm-project-btn,\n.confirm-todo-btn {\n  background-color: green;\n}\n\n.container {\n  display: grid;\n  grid-template-rows: 50px 1fr;\n  grid-template-columns: 400px 400px 1fr;\n  grid-template-areas: \"pagebar pagebar pagebar\" \"projects todos view\";\n  width: 100%;\n  height: 100%;\n}\n\n.pagebar {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  grid-area: pagebar;\n  background-color: purple;\n  color: gold;\n  font-size: 30px;\n  font-weight: bold;\n}\n\n.projects-section {\n  display: flex;\n  flex-direction: column;\n  grid-area: projects;\n  gap: 15px;\n  background-color: white;\n  padding: 25px;\n}\n\n.projects-section h1 {\n  color: purple;\n}\n\n.projects {\n  display: flex;\n  flex-direction: column;\n  gap: 5px;\n}\n\n.project {\n  display: flex;\n  justify-content: space-between;\n  background-color: white;\n  border: none;\n  font-size: 15px;\n}\n\n.project:hover {\n  background-color: whitesmoke;\n}\n\n.add-project {\n  border: none;\n  background-color: white;\n  color: lightgray;\n  text-align: left;\n  font-size: 20px;\n}\n\n.add-project:hover {\n  color: gray;\n}\n\n.remove-project {\n  color: white;\n  font-size: 15px;\n  padding: 2px;\n  max-height: 21px;\n  font-weight: bold;\n  background-color: red;\n  border: none;\n}\n\n.todos-section {\n  display: flex;\n  flex-direction: column;\n  grid-area: todos;\n  background-color: whitesmoke;\n  padding: 25px;\n  gap: 15px;\n}\n\n.todos-section h1 {\n  color: purple;\n}\n\n.pending-todos,\n.done-todos {\n  display: flex;\n  flex-direction: column;\n  gap: 15px;\n}\n\n.todo {\n  display: flex;\n  justify-content: space-between;\n  background-color: whitesmoke;\n  border: none;\n  font-size: 15px;\n}\n\n.todo:hover {\n  background-color: lightgray;\n}\n\n.todo-btns {\n  display: flex;\n  flex-direction: row;\n  gap: 5px;\n  align-items: center;\n  font-size: 20px;\n}\n\n.add-todo {\n  border: none;\n  background-color: whitesmoke;\n  color: gray;\n  text-align: left;\n  font-size: 20px;\n}\n\n.add-todo:hover {\n  color: black;\n}\n\n.do-todo {\n  color: white;\n  font-size: 15px;\n  padding: 2px;\n  font-weight: bold;\n  background-color: green;\n  border: none;\n}\n\n.remove-todo {\n  color: white;\n  font-size: 15px;\n  padding: 2px;\n  font-weight: bold;\n  background-color: red;\n  border: none;\n}\n\n#view {\n  grid-area: view;\n  background-color: purple;\n  color: white;\n}\n\n.todo-info {\n  display: flex;\n  flex-direction: column;\n  gap: 25px;\n  padding: 25px;\n}\n`, \"\"]);\n// Exports\n/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);\n\n\n//# sourceURL=webpack://odin-todolist/./src/styles.css?./node_modules/css-loader/dist/cjs.js\n}");
+
+/***/ },
+
+/***/ "./node_modules/css-loader/dist/runtime/api.js"
+/*!*****************************************************!*\
+  !*** ./node_modules/css-loader/dist/runtime/api.js ***!
+  \*****************************************************/
+(module) {
+
+eval("{\n\n/*\n  MIT License http://www.opensource.org/licenses/mit-license.php\n  Author Tobias Koppers @sokra\n*/\nmodule.exports = function (cssWithMappingToString) {\n  var list = [];\n\n  // return the list of modules as css string\n  list.toString = function toString() {\n    return this.map(function (item) {\n      var content = \"\";\n      var needLayer = typeof item[5] !== \"undefined\";\n      if (item[4]) {\n        content += \"@supports (\".concat(item[4], \") {\");\n      }\n      if (item[2]) {\n        content += \"@media \".concat(item[2], \" {\");\n      }\n      if (needLayer) {\n        content += \"@layer\".concat(item[5].length > 0 ? \" \".concat(item[5]) : \"\", \" {\");\n      }\n      content += cssWithMappingToString(item);\n      if (needLayer) {\n        content += \"}\";\n      }\n      if (item[2]) {\n        content += \"}\";\n      }\n      if (item[4]) {\n        content += \"}\";\n      }\n      return content;\n    }).join(\"\");\n  };\n\n  // import a list of modules into the list\n  list.i = function i(modules, media, dedupe, supports, layer) {\n    if (typeof modules === \"string\") {\n      modules = [[null, modules, undefined]];\n    }\n    var alreadyImportedModules = {};\n    if (dedupe) {\n      for (var k = 0; k < this.length; k++) {\n        var id = this[k][0];\n        if (id != null) {\n          alreadyImportedModules[id] = true;\n        }\n      }\n    }\n    for (var _k = 0; _k < modules.length; _k++) {\n      var item = [].concat(modules[_k]);\n      if (dedupe && alreadyImportedModules[item[0]]) {\n        continue;\n      }\n      if (typeof layer !== \"undefined\") {\n        if (typeof item[5] === \"undefined\") {\n          item[5] = layer;\n        } else {\n          item[1] = \"@layer\".concat(item[5].length > 0 ? \" \".concat(item[5]) : \"\", \" {\").concat(item[1], \"}\");\n          item[5] = layer;\n        }\n      }\n      if (media) {\n        if (!item[2]) {\n          item[2] = media;\n        } else {\n          item[1] = \"@media \".concat(item[2], \" {\").concat(item[1], \"}\");\n          item[2] = media;\n        }\n      }\n      if (supports) {\n        if (!item[4]) {\n          item[4] = \"\".concat(supports);\n        } else {\n          item[1] = \"@supports (\".concat(item[4], \") {\").concat(item[1], \"}\");\n          item[4] = supports;\n        }\n      }\n      list.push(item);\n    }\n  };\n  return list;\n};\n\n//# sourceURL=webpack://odin-todolist/./node_modules/css-loader/dist/runtime/api.js?\n}");
+
+/***/ },
+
+/***/ "./node_modules/css-loader/dist/runtime/noSourceMaps.js"
+/*!**************************************************************!*\
+  !*** ./node_modules/css-loader/dist/runtime/noSourceMaps.js ***!
+  \**************************************************************/
+(module) {
+
+eval("{\n\nmodule.exports = function (i) {\n  return i[1];\n};\n\n//# sourceURL=webpack://odin-todolist/./node_modules/css-loader/dist/runtime/noSourceMaps.js?\n}");
+
+/***/ },
+
+/***/ "./src/styles.css"
+/*!************************!*\
+  !*** ./src/styles.css ***!
+  \************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (__WEBPACK_DEFAULT_EXPORT__)\n/* harmony export */ });\n/* harmony import */ var _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ \"./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js\");\n/* harmony import */ var _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);\n/* harmony import */ var _node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../node_modules/style-loader/dist/runtime/styleDomAPI.js */ \"./node_modules/style-loader/dist/runtime/styleDomAPI.js\");\n/* harmony import */ var _node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);\n/* harmony import */ var _node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../node_modules/style-loader/dist/runtime/insertBySelector.js */ \"./node_modules/style-loader/dist/runtime/insertBySelector.js\");\n/* harmony import */ var _node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);\n/* harmony import */ var _node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ \"./node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js\");\n/* harmony import */ var _node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);\n/* harmony import */ var _node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../node_modules/style-loader/dist/runtime/insertStyleElement.js */ \"./node_modules/style-loader/dist/runtime/insertStyleElement.js\");\n/* harmony import */ var _node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);\n/* harmony import */ var _node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../node_modules/style-loader/dist/runtime/styleTagTransform.js */ \"./node_modules/style-loader/dist/runtime/styleTagTransform.js\");\n/* harmony import */ var _node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);\n/* harmony import */ var _node_modules_css_loader_dist_cjs_js_styles_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../node_modules/css-loader/dist/cjs.js!./styles.css */ \"./node_modules/css-loader/dist/cjs.js!./src/styles.css\");\n\n      \n      \n      \n      \n      \n      \n      \n      \n      \n\nvar options = {};\n\noptions.styleTagTransform = (_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());\noptions.setAttributes = (_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());\noptions.insert = _node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, \"head\");\noptions.domAPI = (_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());\noptions.insertStyleElement = (_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());\n\nvar update = _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_css_loader_dist_cjs_js_styles_css__WEBPACK_IMPORTED_MODULE_6__[\"default\"], options);\n\n\n\n\n       /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (_node_modules_css_loader_dist_cjs_js_styles_css__WEBPACK_IMPORTED_MODULE_6__[\"default\"] && _node_modules_css_loader_dist_cjs_js_styles_css__WEBPACK_IMPORTED_MODULE_6__[\"default\"].locals ? _node_modules_css_loader_dist_cjs_js_styles_css__WEBPACK_IMPORTED_MODULE_6__[\"default\"].locals : undefined);\n\n\n//# sourceURL=webpack://odin-todolist/./src/styles.css?\n}");
+
+/***/ },
+
+/***/ "./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js"
+/*!****************************************************************************!*\
+  !*** ./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js ***!
+  \****************************************************************************/
+(module) {
+
+eval("{\n\nvar stylesInDOM = [];\nfunction getIndexByIdentifier(identifier) {\n  var result = -1;\n  for (var i = 0; i < stylesInDOM.length; i++) {\n    if (stylesInDOM[i].identifier === identifier) {\n      result = i;\n      break;\n    }\n  }\n  return result;\n}\nfunction modulesToDom(list, options) {\n  var idCountMap = {};\n  var identifiers = [];\n  for (var i = 0; i < list.length; i++) {\n    var item = list[i];\n    var id = options.base ? item[0] + options.base : item[0];\n    var count = idCountMap[id] || 0;\n    var identifier = \"\".concat(id, \" \").concat(count);\n    idCountMap[id] = count + 1;\n    var indexByIdentifier = getIndexByIdentifier(identifier);\n    var obj = {\n      css: item[1],\n      media: item[2],\n      sourceMap: item[3],\n      supports: item[4],\n      layer: item[5]\n    };\n    if (indexByIdentifier !== -1) {\n      stylesInDOM[indexByIdentifier].references++;\n      stylesInDOM[indexByIdentifier].updater(obj);\n    } else {\n      var updater = addElementStyle(obj, options);\n      options.byIndex = i;\n      stylesInDOM.splice(i, 0, {\n        identifier: identifier,\n        updater: updater,\n        references: 1\n      });\n    }\n    identifiers.push(identifier);\n  }\n  return identifiers;\n}\nfunction addElementStyle(obj, options) {\n  var api = options.domAPI(options);\n  api.update(obj);\n  var updater = function updater(newObj) {\n    if (newObj) {\n      if (newObj.css === obj.css && newObj.media === obj.media && newObj.sourceMap === obj.sourceMap && newObj.supports === obj.supports && newObj.layer === obj.layer) {\n        return;\n      }\n      api.update(obj = newObj);\n    } else {\n      api.remove();\n    }\n  };\n  return updater;\n}\nmodule.exports = function (list, options) {\n  options = options || {};\n  list = list || [];\n  var lastIdentifiers = modulesToDom(list, options);\n  return function update(newList) {\n    newList = newList || [];\n    for (var i = 0; i < lastIdentifiers.length; i++) {\n      var identifier = lastIdentifiers[i];\n      var index = getIndexByIdentifier(identifier);\n      stylesInDOM[index].references--;\n    }\n    var newLastIdentifiers = modulesToDom(newList, options);\n    for (var _i = 0; _i < lastIdentifiers.length; _i++) {\n      var _identifier = lastIdentifiers[_i];\n      var _index = getIndexByIdentifier(_identifier);\n      if (stylesInDOM[_index].references === 0) {\n        stylesInDOM[_index].updater();\n        stylesInDOM.splice(_index, 1);\n      }\n    }\n    lastIdentifiers = newLastIdentifiers;\n  };\n};\n\n//# sourceURL=webpack://odin-todolist/./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js?\n}");
+
+/***/ },
+
+/***/ "./node_modules/style-loader/dist/runtime/insertBySelector.js"
+/*!********************************************************************!*\
+  !*** ./node_modules/style-loader/dist/runtime/insertBySelector.js ***!
+  \********************************************************************/
+(module) {
+
+eval("{\n\nvar memo = {};\n\n/* istanbul ignore next  */\nfunction getTarget(target) {\n  if (typeof memo[target] === \"undefined\") {\n    var styleTarget = document.querySelector(target);\n\n    // Special case to return head of iframe instead of iframe itself\n    if (window.HTMLIFrameElement && styleTarget instanceof window.HTMLIFrameElement) {\n      try {\n        // This will throw an exception if access to iframe is blocked\n        // due to cross-origin restrictions\n        styleTarget = styleTarget.contentDocument.head;\n      } catch (e) {\n        // istanbul ignore next\n        styleTarget = null;\n      }\n    }\n    memo[target] = styleTarget;\n  }\n  return memo[target];\n}\n\n/* istanbul ignore next  */\nfunction insertBySelector(insert, style) {\n  var target = getTarget(insert);\n  if (!target) {\n    throw new Error(\"Couldn't find a style target. This probably means that the value for the 'insert' parameter is invalid.\");\n  }\n  target.appendChild(style);\n}\nmodule.exports = insertBySelector;\n\n//# sourceURL=webpack://odin-todolist/./node_modules/style-loader/dist/runtime/insertBySelector.js?\n}");
+
+/***/ },
+
+/***/ "./node_modules/style-loader/dist/runtime/insertStyleElement.js"
+/*!**********************************************************************!*\
+  !*** ./node_modules/style-loader/dist/runtime/insertStyleElement.js ***!
+  \**********************************************************************/
+(module) {
+
+eval("{\n\n/* istanbul ignore next  */\nfunction insertStyleElement(options) {\n  var element = document.createElement(\"style\");\n  options.setAttributes(element, options.attributes);\n  options.insert(element, options.options);\n  return element;\n}\nmodule.exports = insertStyleElement;\n\n//# sourceURL=webpack://odin-todolist/./node_modules/style-loader/dist/runtime/insertStyleElement.js?\n}");
+
+/***/ },
+
+/***/ "./node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js"
+/*!**********************************************************************************!*\
+  !*** ./node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js ***!
+  \**********************************************************************************/
+(module, __unused_webpack_exports, __webpack_require__) {
+
+eval("{\n\n/* istanbul ignore next  */\nfunction setAttributesWithoutAttributes(styleElement) {\n  var nonce =  true ? __webpack_require__.nc : 0;\n  if (nonce) {\n    styleElement.setAttribute(\"nonce\", nonce);\n  }\n}\nmodule.exports = setAttributesWithoutAttributes;\n\n//# sourceURL=webpack://odin-todolist/./node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js?\n}");
+
+/***/ },
+
+/***/ "./node_modules/style-loader/dist/runtime/styleDomAPI.js"
+/*!***************************************************************!*\
+  !*** ./node_modules/style-loader/dist/runtime/styleDomAPI.js ***!
+  \***************************************************************/
+(module) {
+
+eval("{\n\n/* istanbul ignore next  */\nfunction apply(styleElement, options, obj) {\n  var css = \"\";\n  if (obj.supports) {\n    css += \"@supports (\".concat(obj.supports, \") {\");\n  }\n  if (obj.media) {\n    css += \"@media \".concat(obj.media, \" {\");\n  }\n  var needLayer = typeof obj.layer !== \"undefined\";\n  if (needLayer) {\n    css += \"@layer\".concat(obj.layer.length > 0 ? \" \".concat(obj.layer) : \"\", \" {\");\n  }\n  css += obj.css;\n  if (needLayer) {\n    css += \"}\";\n  }\n  if (obj.media) {\n    css += \"}\";\n  }\n  if (obj.supports) {\n    css += \"}\";\n  }\n  var sourceMap = obj.sourceMap;\n  if (sourceMap && typeof btoa !== \"undefined\") {\n    css += \"\\n/*# sourceMappingURL=data:application/json;base64,\".concat(btoa(unescape(encodeURIComponent(JSON.stringify(sourceMap)))), \" */\");\n  }\n\n  // For old IE\n  /* istanbul ignore if  */\n  options.styleTagTransform(css, styleElement, options.options);\n}\nfunction removeStyleElement(styleElement) {\n  // istanbul ignore if\n  if (styleElement.parentNode === null) {\n    return false;\n  }\n  styleElement.parentNode.removeChild(styleElement);\n}\n\n/* istanbul ignore next  */\nfunction domAPI(options) {\n  if (typeof document === \"undefined\") {\n    return {\n      update: function update() {},\n      remove: function remove() {}\n    };\n  }\n  var styleElement = options.insertStyleElement(options);\n  return {\n    update: function update(obj) {\n      apply(styleElement, options, obj);\n    },\n    remove: function remove() {\n      removeStyleElement(styleElement);\n    }\n  };\n}\nmodule.exports = domAPI;\n\n//# sourceURL=webpack://odin-todolist/./node_modules/style-loader/dist/runtime/styleDomAPI.js?\n}");
+
+/***/ },
+
+/***/ "./node_modules/style-loader/dist/runtime/styleTagTransform.js"
+/*!*********************************************************************!*\
+  !*** ./node_modules/style-loader/dist/runtime/styleTagTransform.js ***!
+  \*********************************************************************/
+(module) {
+
+eval("{\n\n/* istanbul ignore next  */\nfunction styleTagTransform(css, styleElement) {\n  if (styleElement.styleSheet) {\n    styleElement.styleSheet.cssText = css;\n  } else {\n    while (styleElement.firstChild) {\n      styleElement.removeChild(styleElement.firstChild);\n    }\n    styleElement.appendChild(document.createTextNode(css));\n  }\n}\nmodule.exports = styleTagTransform;\n\n//# sourceURL=webpack://odin-todolist/./node_modules/style-loader/dist/runtime/styleTagTransform.js?\n}");
+
+/***/ },
+
+/***/ "./src/index.js"
+/*!**********************!*\
+  !*** ./src/index.js ***!
+  \**********************/
+(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _modules_controller_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./modules/controller.js */ \"./src/modules/controller.js\");\n/* harmony import */ var _modules_interface_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./modules/interface.js */ \"./src/modules/interface.js\");\n/* harmony import */ var _styles_css__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./styles.css */ \"./src/styles.css\");\n\n\n\n\n\n\nconst controller = new _modules_controller_js__WEBPACK_IMPORTED_MODULE_0__.Controller();\n\nconst taskdo = new _modules_interface_js__WEBPACK_IMPORTED_MODULE_1__.Interface(controller);\n\n/*\ntests\n\nconst todo1 = new Todo(\n  \"Buy bread\",\n  \"go to the grocery store and buy 6 buns\",\n  \"11/22/2026\",\n  \"important\",\n);\n\nconst todo2 = new Todo(\n  \"Clean House\",\n  \"pass the wop on the entira floor\",\n  \"11/26/2026\",\n  \"critical\",\n);\n\nconst project = new Project(\"Home\");\n\nproject.rename(\"Work\");\nproject.rename(\"  \");\nproject.rename(\"\");\nproject.rename(6);\nproject.rename(true);\n\nproject.addTodo(todo1);\nproject.addTodo(todo2);\nproject.addTodo(\"todo3\");\nproject.addTodo(\"\");\nproject.addTodo(\" \");\n\nproject.removeTodo(todo1);\nproject.removeTodo(\"todo2\");\n\nproject.removeTodo(\"\");\nproject.removeTodo(\" \");\n\nproject.doTodo(todo2);*/\n\n\n//# sourceURL=webpack://odin-todolist/./src/index.js?\n}");
+
+/***/ },
+
+/***/ "./src/modules/controller.js"
+/*!***********************************!*\
+  !*** ./src/modules/controller.js ***!
+  \***********************************/
+(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   Controller: () => (/* binding */ Controller)\n/* harmony export */ });\n/* harmony import */ var _project_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./project.js */ \"./src/modules/project.js\");\n/* harmony import */ var _todo_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./todo.js */ \"./src/modules/todo.js\");\n/* harmony import */ var _storage_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./storage.js */ \"./src/modules/storage.js\");\n\n\n\n\nclass Controller {\n  #projects;\n  #currentProject;\n  #currentTodo;\n\n  constructor() {\n    const projects = _storage_js__WEBPACK_IMPORTED_MODULE_2__.Storage.load();\n    this.#projects = projects.length > 0 ? projects : [new _project_js__WEBPACK_IMPORTED_MODULE_0__.Project(\"all\")];\n    this.#currentProject = this.#projects[0];\n    this.#currentTodo = null;\n  }\n\n  get projects() {\n    return [...this.#projects];\n  }\n\n  get currentProject() {\n    return this.#currentProject;\n  }\n\n  get currentTodo() {\n    return this.#currentTodo;\n  }\n\n  changeCurrentTodo(todoId) {\n    const todoToChange = this.#currentProject.searchTodo(todoId);\n\n    if (todoToChange instanceof _todo_js__WEBPACK_IMPORTED_MODULE_1__.Todo) {\n      this.#currentTodo = todoToChange;\n    }\n  }\n\n  changeCurrentProject(projectId) {\n    const projectToChange = this.searchProject(projectId);\n\n    if (projectToChange instanceof _project_js__WEBPACK_IMPORTED_MODULE_0__.Project) {\n      this.#currentProject = projectToChange;\n      this.#currentTodo = null;\n    }\n  }\n\n  createTodo(title, description, dueDate, priority) {\n    if (\n      typeof title === \"string\" &&\n      title.trim() &&\n      typeof description === \"string\" &&\n      description.trim() &&\n      typeof dueDate === \"string\" &&\n      dueDate.trim() &&\n      typeof priority === \"string\" &&\n      priority.trim()\n    ) {\n      const newTodo = new _todo_js__WEBPACK_IMPORTED_MODULE_1__.Todo(title, description, dueDate, priority);\n\n      return newTodo;\n    }\n  }\n\n  createProject(title) {\n    if (typeof title === \"string\" && title.trim()) {\n      const newProject = new _project_js__WEBPACK_IMPORTED_MODULE_0__.Project(title);\n\n      return newProject;\n    }\n  }\n\n  renameProject(newTitle) {\n    if (typeof newTitle === \"string\" && newTitle.trim()) {\n      this.#currentProject.rename(newTitle);\n    }\n\n    this.#save();\n  }\n\n  addTodoToProject(title, description, dueDate, priority) {\n    const newTodo = this.createTodo(title, description, dueDate, priority);\n\n    if (newTodo instanceof _todo_js__WEBPACK_IMPORTED_MODULE_1__.Todo) {\n      this.#currentProject.addTodo(newTodo);\n      this.changeCurrentTodo(newTodo.id);\n    }\n\n    this.#save();\n  }\n\n  removeTodoFromProject(todoId) {\n    this.#currentProject.removeTodo(todoId);\n    this.#currentTodo = null;\n\n    this.#save();\n  }\n\n  doTodoFromProject(todoId) {\n    this.#currentProject.doTodo(todoId);\n\n    this.#save();\n  }\n\n  addProject(title) {\n    const newProject = this.createProject(title);\n\n    if (newProject instanceof _project_js__WEBPACK_IMPORTED_MODULE_0__.Project) {\n      this.#projects.push(newProject);\n    }\n\n    this.#save();\n  }\n\n  removeProject(projectId) {\n    const projectToRemove = this.searchProject(projectId);\n\n    if (projectToRemove instanceof _project_js__WEBPACK_IMPORTED_MODULE_0__.Project) {\n      if (this.#projects.indexOf(projectToRemove) !== -1) {\n        if (projectToRemove === this.#currentProject) {\n          this.#currentProject = this.#projects[0];\n        }\n\n        if (projectToRemove === this.#projects[0]) {\n          return;\n        }\n\n        this.#projects.splice(this.#projects.indexOf(projectToRemove), 1);\n        this.#currentTodo = null;\n      }\n    }\n\n    this.#save();\n  }\n\n  searchProject(idToSearch) {\n    for (let project of this.#projects) {\n      if (project.id === idToSearch) {\n        return project;\n      }\n    }\n    return false;\n  }\n\n  #save() {\n    _storage_js__WEBPACK_IMPORTED_MODULE_2__.Storage.save(this.#projects);\n  }\n}\n\n\n//# sourceURL=webpack://odin-todolist/./src/modules/controller.js?\n}");
+
+/***/ },
+
+/***/ "./src/modules/interface.js"
+/*!**********************************!*\
+  !*** ./src/modules/interface.js ***!
+  \**********************************/
+(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   Interface: () => (/* binding */ Interface)\n/* harmony export */ });\nclass Interface {\n  #controller;\n  #addProjectBtn;\n  #addTodoBtn;\n  #view;\n  #projects;\n  #pendingTodos;\n  #doneTodos;\n  #addProjectDialog;\n  #addProjectForm;\n  #addTodoDialog;\n  #addTodoForm;\n\n  constructor(controller) {\n    this.#controller = controller;\n    this.#addProjectBtn = document.querySelector(\".add-project\");\n    this.#addTodoBtn = document.querySelector(\".add-todo\");\n    this.#view = document.getElementById(\"view\");\n    this.#pendingTodos = document.querySelector(\".pending-todos\");\n    this.#doneTodos = document.querySelector(\".done-todos\");\n    this.#projects = document.querySelector(\".projects\");\n\n    this.#addProjectDialog = document.querySelector(\".project-dialog\");\n    this.#addTodoDialog = document.querySelector(\".todo-dialog\");\n\n    this.#addProjectForm = document.getElementById(\"project-form\");\n    this.#addTodoForm = document.getElementById(\"todo-form\");\n\n    this.#render();\n    this.#bindEvents();\n  }\n\n  #bindEvents() {\n    document\n      .querySelector(\".projects-section\")\n      .addEventListener(\"click\", (event) => {\n        if (event.target.classList.contains(\"add-project\")) {\n          this.#addProjectView();\n        } else if (event.target.closest(\"[data-id]\")) {\n          if (event.target.classList.contains(\"remove-project\")) {\n            this.#removeProjectView(\n              event.target.closest(\"[data-id]\").dataset.id,\n            );\n          } else {\n            this.#changeProjectView(\n              event.target.closest(\"[data-id]\").dataset.id,\n            );\n          }\n        }\n      });\n\n    document\n      .querySelector(\".todos-section\")\n      .addEventListener(\"click\", (event) => {\n        if (event.target.classList.contains(\"add-todo\")) {\n          this.#addTodoView();\n        } else if (event.target.closest(\"[data-id]\")) {\n          if (event.target.classList.contains(\"do-todo\")) {\n            this.#doTodoView(event.target.closest(\"[data-id]\").dataset.id);\n          } else if (event.target.classList.contains(\"remove-todo\")) {\n            this.#removeTodoView(event.target.closest(\"[data-id]\").dataset.id);\n          } else {\n            this.#changeTodoView(event.target.closest(\"[data-id]\").dataset.id);\n          }\n        }\n      });\n\n    this.#setCancelProjectListeners();\n\n    this.#setConfirmProjectListeners();\n\n    this.#setCancelTodoListeners();\n\n    this.#setConfirmTodoListeners();\n  }\n\n  #addProjectView() {\n    this.#addProjectDialog.showModal();\n  }\n\n  #setConfirmProjectListeners() {\n    this.#addProjectForm.addEventListener(\"submit\", (event) => {\n      event.preventDefault();\n      const projectData = new FormData(event.target);\n\n      const projectTitle = projectData.get(\"title\");\n\n      this.#controller.addProject(projectTitle);\n      this.#render();\n\n      this.#addProjectForm.reset();\n\n      this.#addProjectDialog.close();\n    });\n  }\n\n  #setCancelProjectListeners() {\n    const cancelProjectBtn = document.querySelector(\".cancel-project-btn\");\n\n    cancelProjectBtn.addEventListener(\"click\", () => {\n      this.#addProjectForm.reset();\n      this.#addProjectDialog.close();\n    });\n  }\n\n  #removeProjectView(projectIdToRemove) {\n    this.#controller.removeProject(projectIdToRemove);\n    this.#render();\n  }\n\n  #changeProjectView(projectIdToChange) {\n    this.#controller.changeCurrentProject(projectIdToChange);\n    this.#render();\n  }\n\n  #addTodoView() {\n    this.#addTodoDialog.showModal();\n  }\n\n  #setConfirmTodoListeners() {\n    this.#addTodoForm.addEventListener(\"submit\", (event) => {\n      event.preventDefault();\n\n      const todoData = new FormData(event.target);\n\n      const todoTitle = todoData.get(\"title\");\n\n      const todoDescription = todoData.get(\"description\");\n\n      const todoDueDate = todoData.get(\"duedate\");\n\n      const todoPriority = todoData.get(\"priority\");\n\n      this.#controller.addTodoToProject(\n        todoTitle,\n        todoDescription,\n        todoDueDate,\n        todoPriority,\n      );\n      this.#render();\n\n      this.#addTodoForm.reset();\n\n      this.#addTodoDialog.close();\n    });\n  }\n\n  #setCancelTodoListeners() {\n    const cancelTodoBtn = document.querySelector(\".cancel-todo-btn\");\n\n    cancelTodoBtn.addEventListener(\"click\", () => {\n      this.#addTodoForm.reset();\n      this.#addTodoDialog.close();\n    });\n  }\n\n  #doTodoView(todoIdToDo) {\n    this.#controller.doTodoFromProject(todoIdToDo);\n    this.#render();\n  }\n\n  #removeTodoView(todoIdToRemove) {\n    this.#controller.removeTodoFromProject(todoIdToRemove);\n    this.#render();\n  }\n\n  #changeTodoView(todoIdToChange) {\n    this.#controller.changeCurrentTodo(todoIdToChange);\n    this.#render();\n  }\n\n  #render() {\n    this.#renderProjects();\n    this.#renderTodos();\n    this.#renderTodoView();\n  }\n\n  #renderTodoView() {\n    this.#view.replaceChildren();\n\n    const currentTodo = this.#controller.currentTodo;\n    console.table(currentTodo);\n\n    if (!currentTodo) return;\n\n    this.#createTodoViewElements(currentTodo);\n  }\n\n  #createTodoViewElements(currentTodo) {\n    const todoView = document.createElement(\"div\");\n    todoView.classList.add(\"todo-info\");\n    const todoViewTitle = document.createElement(\"h1\");\n    const todoViewDescription = document.createElement(\"h2\");\n    const todoViewDueDate = document.createElement(\"h2\");\n    const todoViewPriority = document.createElement(\"h2\");\n\n    this.#addTodoViewContents(\n      todoView,\n      todoViewTitle,\n      todoViewDescription,\n      todoViewDueDate,\n      todoViewPriority,\n      currentTodo,\n    );\n  }\n\n  #addTodoViewContents(\n    todoView,\n    todoViewTitle,\n    todoViewDescription,\n    todoViewDueDate,\n    todoViewPriority,\n    currentTodo,\n  ) {\n    todoViewTitle.textContent = currentTodo.title;\n    todoViewDescription.textContent = currentTodo.description;\n    todoViewDueDate.textContent = currentTodo.dueDate;\n    todoViewPriority.textContent = currentTodo.priority;\n\n    this.#appendTodoViewNodes(\n      todoView,\n      todoViewTitle,\n      todoViewDescription,\n      todoViewDueDate,\n      todoViewPriority,\n    );\n  }\n\n  #appendTodoViewNodes(\n    todoView,\n    todoViewTitle,\n    todoViewDescription,\n    todoViewDueDate,\n    todoViewPriority,\n  ) {\n    todoView.appendChild(todoViewTitle);\n    todoView.appendChild(todoViewDescription);\n    todoView.appendChild(todoViewDueDate);\n    todoView.appendChild(todoViewPriority);\n\n    this.#view.appendChild(todoView);\n  }\n\n  #renderTodos() {\n    this.#pendingTodos.replaceChildren();\n    this.#doneTodos.replaceChildren();\n\n    const pendingTodos = this.#controller.currentProject.pendingTodos;\n    const doneTodos = this.#controller.currentProject.doneTodos;\n\n    for (let pendingTodoInfo of pendingTodos) {\n      const { todo, todoTitle, todoBtns, doTodoBtn, removeTodoBtn } =\n        this.#createTodoElements(false);\n\n      this.#addTodoClassesAndContent(\n        todo,\n        todoTitle,\n        todoBtns,\n        doTodoBtn,\n        removeTodoBtn,\n        pendingTodoInfo,\n        false,\n      );\n\n      this.#pendingTodos.appendChild(todo);\n    }\n\n    for (let doneTodoInfo of doneTodos) {\n      const { todo, todoTitle, todoBtns, doTodoBtn, removeTodoBtn } =\n        this.#createTodoElements(true);\n\n      this.#addTodoClassesAndContent(\n        todo,\n        todoTitle,\n        todoBtns,\n        doTodoBtn,\n        removeTodoBtn,\n        doneTodoInfo,\n        true,\n      );\n\n      this.#doneTodos.appendChild(todo);\n    }\n  }\n\n  #addTodoClassesAndContent(\n    todo,\n    todoTitle,\n    todoBtns,\n    doTodoBtn = undefined,\n    removeTodoBtn,\n    todoInfo,\n    isDone,\n  ) {\n    todo.classList.add(\"todo\");\n    todo.dataset.id = todoInfo.id;\n    todoTitle.textContent = todoInfo.title;\n    todoBtns.classList.add(\"todo-btns\");\n    if (!isDone) {\n      doTodoBtn.classList.add(\"do-todo\");\n      doTodoBtn.textContent = \"V\";\n    }\n    removeTodoBtn.classList.add(\"remove-todo\");\n    removeTodoBtn.textContent = \"X\";\n  }\n\n  #createTodoElements(isDone) {\n    const todo = document.createElement(\"div\");\n    const todoTitle = document.createElement(\"h2\");\n    const todoBtns = document.createElement(\"div\");\n    const removeTodoBtn = document.createElement(\"button\");\n\n    todo.appendChild(todoTitle);\n    todo.appendChild(todoBtns);\n\n    if (!isDone) {\n      const doTodoBtn = document.createElement(\"button\");\n      todoBtns.appendChild(doTodoBtn);\n      todoBtns.appendChild(removeTodoBtn);\n      return { todo, todoTitle, todoBtns, doTodoBtn, removeTodoBtn };\n    } else {\n      todoBtns.appendChild(removeTodoBtn);\n      return { todo, todoTitle, todoBtns, undefined, removeTodoBtn };\n    }\n  }\n\n  #renderProjects() {\n    this.#projects.replaceChildren();\n\n    const projects = this.#controller.projects;\n\n    for (let projectInfo of projects) {\n      const { project, projectTitle, removeProjectBtn } =\n        this.#createProjectElements();\n\n      this.#addProjectClassesAndContent(\n        project,\n        projectTitle,\n        projectInfo,\n        removeProjectBtn,\n      );\n\n      this.#projects.appendChild(project);\n    }\n\n    console.log(this.#projects);\n  }\n\n  #createProjectElements() {\n    const project = document.createElement(\"div\");\n    const projectTitle = document.createElement(\"h2\");\n    const removeProjectBtn = document.createElement(\"button\");\n    project.appendChild(projectTitle);\n    project.appendChild(removeProjectBtn);\n\n    return { project, projectTitle, removeProjectBtn };\n  }\n\n  #addProjectClassesAndContent(\n    project,\n    projectTitle,\n    projectInfo,\n    removeProjectBtn,\n  ) {\n    project.classList.add(\"project\");\n    project.dataset.id = projectInfo.id;\n    projectTitle.textContent = projectInfo.title;\n    removeProjectBtn.classList.add(\"remove-project\");\n    removeProjectBtn.textContent = \"X\";\n  }\n}\n\n\n//# sourceURL=webpack://odin-todolist/./src/modules/interface.js?\n}");
+
+/***/ },
+
+/***/ "./src/modules/project.js"
+/*!********************************!*\
+  !*** ./src/modules/project.js ***!
+  \********************************/
+(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   Project: () => (/* binding */ Project)\n/* harmony export */ });\n/* harmony import */ var _todo_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./todo.js */ \"./src/modules/todo.js\");\n\nclass Project {\n  #id;\n  #title;\n  #todos;\n\n  constructor(title, todos = [], id = crypto.randomUUID()) {\n    this.#id = id;\n    this.#title = title;\n    this.#todos = Array.isArray(todos) ? todos : [];\n  }\n\n  get id() {\n    return this.#id;\n  }\n\n  get title() {\n    return this.#title;\n  }\n\n  get todos() {\n    return [...this.#todos];\n  }\n\n  get doneTodos() {\n    return this.#todos.filter((todo) => todo.isDone);\n  }\n\n  get pendingTodos() {\n    return this.#todos.filter((todo) => !todo.isDone);\n  }\n\n  rename(newTitle) {\n    if (typeof newTitle === \"string\" && newTitle.trim()) {\n      this.#title = newTitle;\n    }\n  }\n\n  addTodo(todoToAdd) {\n    if (todoToAdd instanceof _todo_js__WEBPACK_IMPORTED_MODULE_0__.Todo) {\n      this.#todos.push(todoToAdd);\n    }\n  }\n\n  removeTodo(idToRemove) {\n    const todoToRemove = this.searchTodo(idToRemove);\n\n    if (todoToRemove instanceof _todo_js__WEBPACK_IMPORTED_MODULE_0__.Todo) {\n      if (this.#todos.indexOf(todoToRemove) !== -1) {\n        this.#todos.splice(this.#todos.indexOf(todoToRemove), 1);\n      }\n    }\n  }\n\n  doTodo(idToDo) {\n    const todoToDo = this.searchTodo(idToDo);\n\n    if (todoToDo instanceof _todo_js__WEBPACK_IMPORTED_MODULE_0__.Todo) {\n      todoToDo.do();\n    }\n  }\n\n  searchTodo(idToSearch) {\n    for (let todo of this.#todos) {\n      if (todo.id === idToSearch) {\n        return todo;\n      }\n    }\n    return false;\n  }\n\n  toJSON() {\n    return {\n      id: this.#id,\n      title: this.#title,\n      todos: this.#todos,\n    };\n  }\n}\n\n\n//# sourceURL=webpack://odin-todolist/./src/modules/project.js?\n}");
+
+/***/ },
+
+/***/ "./src/modules/storage.js"
+/*!********************************!*\
+  !*** ./src/modules/storage.js ***!
+  \********************************/
+(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   Storage: () => (/* binding */ Storage)\n/* harmony export */ });\n/* harmony import */ var _project_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./project.js */ \"./src/modules/project.js\");\n/* harmony import */ var _todo_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./todo.js */ \"./src/modules/todo.js\");\n\n\n\nclass Storage {\n  static save(projects) {\n    const projectsJson = JSON.stringify(projects);\n\n    localStorage.setItem(\"projects\", projectsJson);\n  }\n\n  static load() {\n    const projectsJson = localStorage.getItem(\"projects\");\n\n    if (!projectsJson) return [];\n\n    const projects = JSON.parse(projectsJson).map((project) => {\n      const todos = project.todos.map((todo) => {\n        const rawTodo = new _todo_js__WEBPACK_IMPORTED_MODULE_1__.Todo(\n          todo.title,\n          todo.description,\n          todo.dueDate,\n          todo.priority,\n          todo.isDone,\n          todo.id,\n        );\n\n        return rawTodo;\n      });\n\n      const rawProject = new _project_js__WEBPACK_IMPORTED_MODULE_0__.Project(project.title, todos, project.id);\n\n      return rawProject;\n    });\n\n    return projects;\n  }\n}\n\n\n//# sourceURL=webpack://odin-todolist/./src/modules/storage.js?\n}");
+
+/***/ },
+
+/***/ "./src/modules/todo.js"
+/*!*****************************!*\
+  !*** ./src/modules/todo.js ***!
+  \*****************************/
+(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   Todo: () => (/* binding */ Todo)\n/* harmony export */ });\nclass Todo {\n  #id;\n  #title;\n  #description;\n  #dueDate;\n  #priority;\n  #isDone;\n\n  constructor(\n    title,\n    description,\n    dueDate,\n    priority,\n    isDone = false,\n    id = crypto.randomUUID(),\n  ) {\n    this.#id = id;\n    this.#title = title;\n    this.#description = description;\n    this.#dueDate = dueDate;\n    this.#priority = priority;\n    this.#isDone = isDone;\n  }\n  get id() {\n    return this.#id;\n  }\n\n  get title() {\n    return this.#title;\n  }\n\n  get description() {\n    return this.#description;\n  }\n\n  get dueDate() {\n    return this.#dueDate;\n  }\n\n  get priority() {\n    return this.#priority;\n  }\n\n  get isDone() {\n    return this.#isDone;\n  }\n\n  do() {\n    this.#isDone = true;\n  }\n\n  toJSON() {\n    return {\n      id: this.#id,\n      title: this.#title,\n      description: this.#description,\n      dueDate: this.#dueDate,\n      priority: this.#priority,\n      isDone: this.#isDone,\n    };\n  }\n}\n\n\n//# sourceURL=webpack://odin-todolist/./src/modules/todo.js?\n}");
+
+/***/ }
+
+/******/ 	});
+/************************************************************************/
+/******/ 	// The module cache
+/******/ 	const __webpack_module_cache__ = {};
+/******/ 	
+/******/ 	// The require function
+/******/ 	function __webpack_require__(moduleId) {
+/******/ 		// Check if module is in cache
+/******/ 		const cachedModule = __webpack_module_cache__[moduleId];
+/******/ 		if (cachedModule !== undefined) {
+/******/ 			return cachedModule.exports;
+/******/ 		}
+/******/ 		// Create a new module (and put it into the cache)
+/******/ 		const module = __webpack_module_cache__[moduleId] = {
+/******/ 			id: moduleId,
+/******/ 			// no module.loaded needed
+/******/ 			exports: {}
+/******/ 		};
+/******/ 	
+/******/ 		// Execute the module function
+/******/ 		if (!(moduleId in __webpack_modules__)) {
+/******/ 			delete __webpack_module_cache__[moduleId];
+/******/ 			const e = new Error("Cannot find module '" + moduleId + "'");
+/******/ 			e.code = 'MODULE_NOT_FOUND';
+/******/ 			throw e;
+/******/ 		}
+/******/ 		__webpack_modules__[moduleId](module, module.exports, __webpack_require__);
+/******/ 	
+/******/ 		// Return the exports of the module
+/******/ 		return module.exports;
+/******/ 	}
+/******/ 	
+/************************************************************************/
+/******/ 	/* webpack/runtime/compat get default export */
+/******/ 	// getDefaultExport function for compatibility with non-harmony modules
+/******/ 	__webpack_require__.n = (module) => {
+/******/ 		const getter = module && module.__esModule ?
+/******/ 			() => (module['default']) :
+/******/ 			() => (module);
+/******/ 		__webpack_require__.d(getter, { a: getter });
+/******/ 		return getter;
+/******/ 	};
+/******/ 	
+/******/ 	/* webpack/runtime/define property getters */
+/******/ 	// define getter/value functions for harmony exports
+/******/ 	__webpack_require__.d = (exports, definition) => {
+/******/ 		for(var key in definition) {
+/******/ 			if(__webpack_require__.o(definition, key) && !__webpack_require__.o(exports, key)) {
+/******/ 				Object.defineProperty(exports, key, { enumerable: true, get: definition[key] });
+/******/ 			}
+/******/ 		}
+/******/ 	};
+/******/ 	
+/******/ 	/* webpack/runtime/hasOwnProperty shorthand */
+/******/ 	__webpack_require__.o = (obj, prop) => (Object.prototype.hasOwnProperty.call(obj, prop));
+/******/ 	
+/******/ 	/* webpack/runtime/make namespace object */
+/******/ 	// define __esModule on exports
+/******/ 	__webpack_require__.r = (exports) => {
+/******/ 		Object.defineProperty(exports, Symbol.toStringTag, { value: 'Module' });
+/******/ 		Object.defineProperty(exports, '__esModule', { value: true });
+/******/ 	};
+/******/ 	
+/******/ 	/* webpack/runtime/nonce */
+/******/ 	__webpack_require__.nc = undefined;
+/******/ 	
+/************************************************************************/
+/******/ 	
+/******/ 	// startup
+/******/ 	// Load entry module and return exports
+/******/ 	// This entry module can't be inlined because the eval devtool is used.
+/******/ 	let __webpack_exports__ = __webpack_require__("./src/index.js");
+/******/ 	
+/******/ })()
+;

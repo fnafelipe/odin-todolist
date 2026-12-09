@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+  <script defer src="main.js"></script></head>
+  <body>
+    <dialog class="project-dialog">
+      <form id="project-form">
+        <div class="input">
+          <label for="project-title">Title</label>
+          <input
+            name="title"
+            id="project-title"
+            minlength="3"
+            maxlength="50"
+            required
+          />
+        </div>
+
+        <div class="project-btns">
+          <button type="button" class="cancel-project-btn">Cancel</button>
+
+          <button type="submit" class="confirm-project-btn">Confirm</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog class="todo-dialog">
+      <form id="todo-form">
+        <div class="input">
+          <label for="todo-title">Title</label>
+          <input
+            name="title"
+            id="todo-title"
+            type="text"
+            minlength="3"
+            maxlength="50"
+            required
+          />
+        </div>
+
+        <div class="input">
+          <label for="todo-description">Description</label>
+          <textarea
+            name="description"
+            id="todo-description"
+            rows="5"
+            maxlength="100"
+            required
+          ></textarea>
+        </div>
+
+        <div class="input">
+          <label for="todo-duedate">Due Date</label>
+          <input name="duedate" id="todo-duedate" type="date" required />
+        </div>
+
+        <div class="input">
+          <label for="todo-priority">Priority</label>
+          <select name="priority" id="todo-priority" required>
+            <option value="optional">Optional</option>
+            <option value="important">Important</option>
+            <option value="critical">Critical</option>
+          </select>
+        </div>
+
+        <div class="btns">
+          <button type="button" class="cancel-todo-btn">Cancel</button>
+
+          <button type="submit" class="confirm-todo-btn">Confirm</button>
+        </div>
+      </form>
+    </dialog>
+    <div class="container">
+      <div class="pagebar">T A S K D O</div>
+
+      <div class="projects-section">
+        <h1>Projects</h1>
+        <nav class="projects"></nav>
+        <button class="add-project">Add Project +</button>
+      </div>
+
+      <div class="todos-section">
+        <h1>Pending</h1>
+        <nav class="pending-todos"></nav>
+        <button class="add-todo">Add Todo +</button>
+        <h1>Done</h1>
+        <nav class="done-todos"></nav>
+      </div>
+
+      <div id="view"></div>
+    </div>
+  </body>
+</html>
