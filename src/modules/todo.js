@@ -6,13 +6,20 @@ export class Todo {
   #priority;
   #isDone;
 
-  constructor(title, description, dueDate, priority) {
-    this.#id = crypto.randomUUID();
+  constructor(
+    title,
+    description,
+    dueDate,
+    priority,
+    isDone = false,
+    id = crypto.randomUUID(),
+  ) {
+    this.#id = id;
     this.#title = title;
     this.#description = description;
     this.#dueDate = dueDate;
     this.#priority = priority;
-    this.#isDone = false;
+    this.#isDone = isDone;
   }
   get id() {
     return this.#id;

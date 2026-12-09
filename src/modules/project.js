@@ -4,10 +4,10 @@ export class Project {
   #title;
   #todos;
 
-  constructor(title) {
-    this.#id = crypto.randomUUID();
+  constructor(title, todos = [], id = crypto.randomUUID()) {
+    this.#id = id;
     this.#title = title;
-    this.#todos = [];
+    this.#todos = Array.isArray(todos) ? todos : [];
   }
 
   get id() {
