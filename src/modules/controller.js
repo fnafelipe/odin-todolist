@@ -1,5 +1,6 @@
 import { Project } from "./project.js";
 import { Todo } from "./todo.js";
+import { Storage } from "./storage.js";
 
 export class Controller {
   #projects;
@@ -7,7 +8,8 @@ export class Controller {
   #currentTodo;
 
   constructor() {
-    this.#projects = [new Project("all")];
+    const projects = Storage.load();
+    this.#projects = projects.length > 0 ? projects : [new Project("all")];
     this.#currentProject = this.#projects[0];
     this.#currentTodo = null;
   }
@@ -70,6 +72,8 @@ export class Controller {
     if (typeof newTitle === "string" && newTitle.trim()) {
       this.#currentProject.rename(newTitle);
     }
+
+    this.#save();
   }
 
   addTodoToProject(title, description, dueDate, priority) {
@@ -79,15 +83,21 @@ export class Controller {
       this.#currentProject.addTodo(newTodo);
       this.changeCurrentTodo(newTodo.id);
     }
+
+    this.#save();
   }
 
   removeTodoFromProject(todoId) {
     this.#currentProject.removeTodo(todoId);
     this.#currentTodo = null;
+
+    this.#save();
   }
 
   doTodoFromProject(todoId) {
     this.#currentProject.doTodo(todoId);
+
+    this.#save();
   }
 
   addProject(title) {
@@ -96,6 +106,8 @@ export class Controller {
     if (newProject instanceof Project) {
       this.#projects.push(newProject);
     }
+
+    this.#save();
   }
 
   removeProject(projectId) {
@@ -107,10 +119,16 @@ export class Controller {
           this.#currentProject = this.#projects[0];
         }
 
+        if (projectToRemove === this.#projects[0]) {
+          return;
+        }
+
         this.#projects.splice(this.#projects.indexOf(projectToRemove), 1);
         this.#currentTodo = null;
       }
     }
+
+    this.#save();
   }
 
   searchProject(idToSearch) {
@@ -120,5 +138,9 @@ export class Controller {
       }
     }
     return false;
+  }
+
+  #save() {
+    Storage.save(this.#projects);
   }
 }
